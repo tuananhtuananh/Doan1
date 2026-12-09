@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cart</title>
+    <link rel="stylesheet" type="text/css" href="../CSS/cart.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/header.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/footer.css">
+    <script src="../JS/main.js" defer></script>
+    <script src="../JS/cart.js" defer></script>
+</head>
+
+<body>
+    <div id="header"></div>
+
+    <div id="main">
+        <h1>Giỏ hàng của bạn</h1>
+
+        <div class="cart-container">
+
+            <!-- BÊN TRÁI -->
+            <div class="cart-left" id="cart-items">
+                <!-- Các sản phẩm trong giỏ hàng sẽ được load tự động từ local storage bằng JS -->
+            </div>
+
+            <!-- BÊN PHẢI -->
+            <div class="cart-right">
+                <h2>Tổng thanh toán</h2>
+                <p>Tạm tính: <span id="cart-subtotal">0đ</span></p>
+                <p>Giảm giá: 0đ</p>
+                <h3>Tổng cộng: <span id="cart-total">0đ</span></h3>
+                <button class="checkout" onclick="checkout()">Thanh toán</button>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <h1>Liên hệ với chúng tôi</h1>
+        <ul>
+            <li><a href="https://www.facebook.com/djd.jd.94695/" target="_blank"><img src="../images/facebook.png"
+                        alt="Facebook"> </a></li>
+            <li><a href="https://www.tiktok.com/@laiduc55" target="_blank"><img src="../images/tik-tok.png"
+                        alt="Tiktok"> </a>
+            </li>
+            <li><a href="https://www.instagram.com/laithaiduc/" target="_blank"><img src="../images/instagram.png"
+                        alt="Instagram">
+                </a></li>
+        </ul>
+    </footer>
+</body>
+
+</html>

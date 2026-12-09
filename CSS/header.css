@@ -1,0 +1,87 @@
+/* ===== HEADER ===== */
+.main-header {
+    background-color: #ffffff;
+    padding: 10px 40px;
+    border-bottom: 1px solid #eee;
+}
+
+/* ===== MENU ===== */
+.main-header ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    list-style: none;
+}
+
+/* ===== ITEM ===== */
+.main-header li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* ===== LOGO ===== */
+.logo img {
+    height: 50px;
+    object-fit: contain;
+}
+
+/* ===== LINK ===== */
+.main-header a {
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+    position: relative;
+    transition: 0.3s;
+}
+
+/* Hover chữ */
+.main-header a:hover {
+    color: #007bff;
+}
+
+/* ===== LINE HOVER ===== */
+.main-header a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0%;
+    height: 2px;
+    background-color: #007bff;
+    transition: 0.3s;
+}
+
+.main-header a:hover::after {
+    width: 100%;
+}
+
+/* ===== BUTTON ===== */
+.main-header button {
+    padding: 6px 12px;
+    border: 1px solid #007bff;
+    background-color: white;
+    color: #007bff;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+/* Hover button */
+.main-header button:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+/* ===== CART ===== */
+.main-header img[alt="Giỏ hàng"] {
+    height: 22px;
+}
+
+/* ===== CART LINK ===== */
+.main-header a:has(img[alt="Giỏ hàng"]) {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
